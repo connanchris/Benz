@@ -1,0 +1,50 @@
+body {
+  font-family: Georgia, serif;
+  margin: 0;
+  padding: 0;
+  background: #fdfdfd;
+  color: #333;
+  text-align: center;
+  line-height: 1.6;
+}
+
+header {
+  padding: 2rem 1rem;
+  background: #000;
+  color: #fff;
+}
+
+header h1 {
+  font-size: 2rem;
+}
+
+header p {
+  font-size: 1rem;
+  margin-top: 5px;
+}
+
+main {
+  padding: 2rem 1rem;
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+h2 {
+  margin-top: 2rem;
+  color: #555;
+}
+
+.image img {
+  width: 80%;
+  max-width: 600px;
+  margin: 2rem auto;
+  display: block;
+  border-radius: 8px;
+}
+
+footer {
+  background: #000;
+  color: #fff;
+  padding: 1rem;
+  font-size: 0.9rem;
+}
